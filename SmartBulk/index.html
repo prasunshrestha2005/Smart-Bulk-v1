@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111215">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>SmartBulk — Nutrition & meal planning</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="icon" href="./assets/icon-192.png">
+<link rel="stylesheet" href="./css/style.css">
+<script type="module" src="./js/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="top-inner"><a class="brand" href="#today" aria-label="SmartBulk home"><span class="brand-mark">S<span>B</span></span> SMART<span>BULK</span></a><button class="icon-btn" data-act="nav" data-page="profile" aria-label="Settings">⚙</button></div></header>
+<main id="view" tabindex="-1"><p class="empty">Opening SmartBulk…</p></main>
+<nav class="bottom" aria-label="Main navigation">
+<button data-act="nav" data-page="today"><span aria-hidden="true">⌂</span>Today</button>
+<button data-act="nav" data-page="plan"><span aria-hidden="true">▤</span>Plan</button>
+<button class="add-nav" data-act="nav" data-page="add"><span aria-hidden="true">+</span>Add</button>
+<button data-act="nav" data-page="progress"><span aria-hidden="true">↗</span>Progress</button>
+<button data-act="nav" data-page="profile"><span aria-hidden="true">⚙</span>Profile</button>
+</nav>
+<dialog id="modal"><div class="dialog-top"><h2 id="modal-title"></h2><button class="icon-btn" data-act="close" aria-label="Close">×</button></div><div id="modal-body"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<input id="restore-file" type="file" accept=".json,application/json" hidden>
+<noscript>SmartBulk requires JavaScript.</noscript>
+</body>
+</html>
